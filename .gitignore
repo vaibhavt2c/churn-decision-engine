@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+
+# MLflow & Artifacts
+mlruns/
+mlartifacts/
+artifacts/*.joblib
+artifacts/*.json
+
+# Data
+data/raw/*.csv
+!data/sample_customers.csv
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
